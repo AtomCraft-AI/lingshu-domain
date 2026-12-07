@@ -58,8 +58,7 @@
 ## 技术栈
 
 - **框架与构建**：React 19 + TypeScript 5.9 + Vite 7
-- **样式与组件**：Tailwind CSS 3 + shadcn/ui（Radix UI）+ Lucide Icons
-- **动效系统**：GSAP 3（ScrollTrigger）+ 自定义 CSS 动效层
+- **样式与组件**：Tailwind CSS 3 + 模块化原生 CSS（`tokens.css` / `site.css`）+ shadcn/ui + Lucide Icons
 
 ---
 
@@ -75,21 +74,25 @@ lingshu-domain/
 │   └── assets/                    # 游戏立绘、Q版、场景与玩法静态资源（50 张）
 ├── src/
 │   ├── components/
+│   │   ├── BrandMark.tsx          # 品牌徽标组件
+│   │   ├── Footer.tsx             # 页脚组件
+│   │   ├── Navbar.tsx             # 顶栏与移动端抽屉导航
 │   │   ├── SignalField.tsx        # 信号场 Canvas 背景组件
+│   │   ├── TrailerModal.tsx       # 概念预览弹窗
 │   │   └── ui/                    # shadcn/ui 基础组件库（保留扩展）
+│   ├── sections/                  # 页面主区块（Hero/World/Gameplay/Characters/Scenes/Story/Community）
 │   ├── data/
-│   │   └── index.ts               # 角色、场景、玩法与剧情章节数据及类型
+│   │   └── index.ts               # 全站结构化内容数据与外部白皮书链接
 │   ├── hooks/
-│   │   ├── useCinematicMotion.ts  # GSAP 滚动与叙事动效 Hook
+│   │   ├── usePageEffects.ts      # 滚动进度、可视区显现、弹窗锁滚动与键盘事件
 │   │   └── use-mobile.ts
 │   ├── lib/
 │   │   └── utils.ts
 │   ├── styles/
-│   │   ├── index.css              # Tailwind 入口与主题变量
-│   │   ├── App.css                # 主体页面样式
-│   │   ├── redesign.css           # 视觉重设计覆盖样式
-│   │   └── motion.css             # 动效与过渡样式
-│   ├── App.tsx                    # 应用主组件
+│   │   ├── index.css              # Tailwind 与样式总入口
+│   │   ├── tokens.css             # 统一色板、字体、间距与层级变量
+│   │   └── site.css               # 响应式与交互样式
+│   ├── App.tsx                    # 应用主装配组件
 │   └── main.tsx                   # 应用入口
 ├── components.json
 ├── index.html

@@ -1,0 +1,45 @@
+:root {
+  /* Core dark charcoal surfaces (single temperature family) */
+  --bg-base: #090d10;
+  --bg-elevated: #0f1519;
+  --bg-panel: #141c21;
+  --bg-panel-hover: #1a242b;
+
+  /* Text hierarchy (WCAG AA on dark surfaces) */
+  --text-primary: #efede6;
+  --text-secondary: #a9b3af;
+  --text-muted: #76837f;
+
+  /* Single brand accent (prefixed to avoid colliding with Tailwind/shadcn HSL vars) */
+  --lsd-accent: #e85d3f;
+  --lsd-accent-hover: #f26c4f;
+  --lsd-accent-soft: rgba(232, 93, 63, 0.14);
+
+  /* Structural hairlines */
+  --lsd-border: rgba(234, 239, 236, 0.12);
+  --lsd-border-strong: rgba(234, 239, 236, 0.24);
+
+  /* Typography */
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Consistent sharp-technical radius scale */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Layout & z-index scale */
+  --nav-height: 68px;
+  --container-max: 1320px;
+  --gutter: clamp(20px, 4vw, 48px);
+
+  --z-bg: 0;
+  --z-base: 1;
+  --z-sticky: 30;
+  --z-nav: 50;
+  --z-drawer: 80;
+  --z-modal: 100;
+
+  /* Easing */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
